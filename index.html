@@ -1,0 +1,84 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>IRCTC — Explore India by rail</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#102949;background:#f6f8fb;font:16px Arial,sans-serif}header,nav,.row,button,a,.wrap{display:flex;align-items:center;gap:12px}header{background:white;height:78px}.wrap,main{width:min(1160px,90%);margin:auto}.wrap,.row{justify-content:space-between}a,button{color:inherit;text-decoration:none;font:600 15px Arial;cursor:pointer;border:none;background:none;padding:0}nav{gap:34px}a:hover,button:hover{color:#dc510c}.brand{font-size:25px;font-weight:900;letter-spacing:-1px}.brand svg,.go{background:#123e83;color:white;padding:8px;border-radius:12px}nav a:first-child{color:#1655ae;border-bottom:3px solid;padding:29px 0 26px}.go{padding:13px 19px}.go:hover,.search:hover{color:white;filter:brightness(.9)}
+.hero{position:relative;background:#fff2d9;height:444px;overflow:hidden}.hero>svg{position:absolute;right:0;height:100%;width:100%}.copy{position:relative;padding-top:76px}h1{font-size:clamp(52px,5.3vw,82px);letter-spacing:-.055em;margin:0;line-height:1.04}em{color:#e85d17;font:italic bold 1.08em Georgia;letter-spacing:-.06em}p{color:#506078;line-height:1.55}.copy p{font-size:18px}
+main{position:relative;margin-top:-85px}form,article{background:white;border-radius:22px;box-shadow:0 10px 35px #15366910;padding:28px}h2{margin:0;font-size:22px;letter-spacing:-.6px}.fields{display:grid;grid-template-columns:1fr 1fr .91fr .8fr auto;gap:12px;margin:24px 0 18px}label{display:block;font-size:13px;color:#56677c} .field{position:relative;border:1px solid #d8dfe9;padding:15px;border-radius:13px;min-width:0}.field:focus-within{border-color:#1555ae}input,select{font:600 17px Arial;color:#112b4c;background:white;border:none;width:100%;margin-top:9px;outline:none;min-width:0}input[type=checkbox]{width:auto;margin:0 7px 0 0;accent-color:#164fa3} .swap{position:absolute;right:-24px;top:25px;border:1px solid #dae1eb;background:white;border-radius:50%;width:36px;height:36px;justify-content:center;color:#1555ae;z-index:1;font-size:20px}.field:nth-child(2){padding-left:26px}.search{background:#ed5c14;color:white;justify-content:center;padding:0 22px;border-radius:13px;font-size:16px}.options{display:flex;gap:22px;flex-wrap:wrap}.options label{display:flex;align-items:center}.routes{margin:40px 0 20px}#cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}article{padding:20px;text-align:left;border:1px solid #e5ebf1;border-radius:16px}article button{width:100%;text-align:left;gap:16px;font-size:17px}small{display:block;font-size:13px;color:#63728a;font-weight:400;margin-top:7px}.icon{background:#e7efff;padding:12px;border-radius:14px;color:#174b98}article:nth-child(2) .icon{background:#fff0dd;color:#b95819}article:nth-child(3) .icon{background:#d6f5ed;color:#147464}footer{margin:40px auto;font-size:13px;color:#586b81}dialog{border:0;border-radius:20px;color:inherit;padding:28px;width:min(460px,92%)}dialog::backdrop{background:#081f42aa}dialog article{margin:14px 0}dialog a{justify-content:center}
+@media(max-width:1050px){.fields{grid-template-columns:1fr 1fr}.search{grid-column:span 2;height:54px}nav{gap:16px}#cards{grid-template-columns:1fr}.hero>svg{width:115%;right:-14%}}
+@media(max-width:760px){header{height:auto}.wrap{flex-wrap:wrap;padding:12px 0}nav{order:3;width:100%;justify-content:space-between;gap:4px}nav a,nav a:first-child{font-size:13px;padding:6px 0}.hero{height:375px}.hero>svg{height:250px;mask-image:linear-gradient(transparent,black 30%);width:100%;bottom:0;right:0}.copy{padding-top:24px}h1{font-size:min(10.4vw,42px)}.copy p{font-size:14px;margin-top:9px}.go{font-size:13px}main{margin-top:-36px}form{padding:18px}.fields{gap:9px}.field{padding:12px 8px}input,select{font-size:14px}.options{gap:12px}h2{font-size:19px}.swap{top:21px;right:-21px}.row label{font-size:12px}}
+@media(min-width:761px) and (max-width:1250px){.hero>svg{height:34vw;bottom:0;mask-image:linear-gradient(transparent,black 25%)}.hero{height:38vw;min-height:360px}.copy{padding-top:50px}}@media(min-width:1550px){.hero{height:31vw}}</style>
+<header><div class="wrap"><a href="#" class="brand"><svg width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="2" width="16" height="17" rx="4"/><path d="M4 12h16M12 5v7M4 5h16M8 19l-4 4m12-4 4 4M7 15h3m4 0h3"/></svg>IRCTC</a>
+<nav><a href="#plan">Trains</a><a href="https://www.indianrail.gov.in/enquiry/PNR/PnrEnquiry.html">PNR Status</a><a href="https://enquiry.indianrail.gov.in/mntes/">Track Train</a><a href="https://www.irctctourism.com/">Holidays</a></nav><a class="go" href="https://www.irctc.co.in/nget/train-search">Visit IRCTC ↗</a></div></header>
+<section class="hero">
+<svg viewBox="0 0 1440 444" preserveAspectRatio="xMaxYMax slice" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#ffd598"/><stop offset=".6" stop-color="#fff3cc"/></linearGradient>
+<linearGradient id="fade"><stop stop-color="#fff2d9"/><stop offset=".27" stop-color="#fff2d9"/><stop offset=".57" stop-color="#fff2d9" stop-opacity="0"/></linearGradient>
+<linearGradient id="metal" x2="0" y2="1"><stop stop-color="white"/><stop offset="1" stop-color="#93b6d0"/></linearGradient>
+<pattern id="arch" width="112" height="150" patternUnits="userSpaceOnUse"><path fill="#213e52" d="M0 150V0H112V150H97V69a41 41 0 0 0-82 0V150"/></pattern>
+<g id="car"><rect width="166" height="83" rx="6" fill="url(#metal)"/><path fill="#1257aa" d="M0 7h166v8H0zm0 45h166v9H0z"/><rect y="19" width="166" height="29" fill="#102d49"/><path stroke="#487893" stroke-width="20" stroke-dasharray="22 5" d="M6 33h140"/><rect x="147" y="11" width="16" height="59" fill="#1b5094"/></g>
+<path id="tree" d="M0 0l-14 32h7l-13 23h9l-14 25h50L11 55h9L7 32h7Z"/>
+</defs>
+<rect width="1440" height="444" fill="url(#sky)"/><circle cx="1005" cy="134" r="92" fill="#fff8d6"/>
+<path fill="#ffedc8" d="M1080 99q35-13 56-9 30-39 65-8 44-5 77 17ZM710 130q35-18 66-14 36-35 65-4 48 0 65 18Z"/>
+<path fill="#e9a679" d="M450 300L825 143l56 19 81-31 120 50 180-98 65 30 113-58v389H450"/>
+<path fill="#8a9990" d="M410 320L730 170l146 56 133-50 75 24 210-82 50 9 96-39v356H410"/>
+<path fill="#41797b" d="M420 338l350-115 167 42 222-88 54 18 227-61v310H420"/>
+<path fill="#93c2b7" d="M450 300h990v144H450z"/><path fill="#ffdc9b" d="M910 300h80l-62 10 121 5-219 7 140 9-270 10Z"/>
+<path stroke="#354857" stroke-width="2" fill="none" d="M829 74q10-3 16 6 2-10 14-12m-67 32q8-2 13 4 3-8 11-9m59-49q6-1 10 4 2-7 10-8"/>
+<g transform="matrix(1 -.085 0 1 730 336)"><path fill="url(#arch)" d="M0 0h760v180H0Z"/><path stroke="#152e43" stroke-width="12" d="M0 0h760"/><path stroke="#cb9062" stroke-width="5" d="M0 9h760"/></g>
+<g transform="translate(820 316) skewY(-5)" fill="#10273d">
+<path d="M25 4h680v-40H25Z"/><use href="#car" x="198" y="-90"/><use href="#car" x="367" y="-90"/><use href="#car" x="536" y="-90"/>
+<path fill="url(#metal)" d="M0-25Q6-56 58-85Q76-96 108-93L195-90V-7H29Q-5-9 0-25"/>
+<path fill="#1454a0" d="M0-23Q49-15 85-33L148-83H195V-76H154L109-36Q85-6 48-6L13-10Q0-13 0-23"/>
+<path d="M12-49Q50-88 78-85L108-83Q93-57 63-47Z"/><path fill="#50748c" d="M26-55Q55-82 79-81L94-80 64-55Z"/>
+<path d="M107-44l46-27h42v29h-88Z"/><path fill="#195eb5" d="M115-38h80v9h-94Z"/><path fill="#fff9bc" d="M12-34h15l-7 5H8zm34 0 24-4-9 7-15 2Z"/><path stroke="#fa812b" stroke-width="3" d="M118-25h77"/>
+</g>
+<g fill="#1c5156" id="forest"></g><rect width="1440" height="444" fill="url(#fade)"/>
+</svg>
+<div class="copy wrap" style="display:block"><h1>Discover India,<br><em>one train</em> at a time.</h1><p>Find trains, check fares and plan your journey.</p></div></section>
+<main><form id="plan"><div class="row"><h2>Book train tickets</h2><label><input type="checkbox" id="flex">Flexible dates</label></div>
+<div class="fields"><label class="field">From<input id="origin" list="stations" required value="New Delhi" autocomplete="off"><button type="button" class="swap" aria-label="Swap stations">⇄</button></label>
+<label class="field">To<input id="dest" list="stations" required value="Mumbai" autocomplete="off"></label>
+<label class="field">Journey date<input type="date" id="day" required></label>
+<label class="field">Travel class<select id="coach"><option>All classes</option><option>Sleeper</option><option>AC 3 Tier</option><option>AC 2 Tier</option><option>First AC</option></select></label>
+<button class="search"><svg width="21" height="21" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="9" r="7"/><path d="M14 14l6 6"/></svg>Search trains</button></div>
+<div class="options"><label><input type="checkbox" id="available">Available seats only</label><label><input type="checkbox" id="tatkal">Tatkal quota</label></div></form>
+<datalist id="stations"></datalist><h2 class="routes">Popular routes</h2><div id="cards"></div>
+<footer>Independent IRCTC redesign concept · Sample journeys and fares only. Book on the official IRCTC website.</footer></main>
+<dialog><div class="row"><h2>Journey preview</h2><button aria-label="Close" onclick="this.closest('dialog').close()">✕</button></div><p id="summary"></p><div id="results"></div><p>Illustrative schedules and fares only. Check live availability and book on IRCTC.</p><a class="go" href="https://www.irctc.co.in/nget/train-search">Go to official IRCTC ↗</a></dialog>
+<script>
+const $=id=>document.getElementById(id), from=$('origin'), to=$('dest'), day=$('day')
+for(let i=0;i<70;i++){
+ const x=i*9+315, y=288+Math.sin(i/9)*27+i*.7-(i*37%49)
+ $('forest').insertAdjacentHTML('beforeend','<use href="#tree" transform="translate('+x+' '+y+') scale(1 2)"/>')
+}
+const today=new Date()
+day.value=day.min=new Date(today-today.getTimezoneOffset()*60000).toISOString().slice(0,10)
+const routes=[['New Delhi','Mumbai',585],['Bengaluru','Chennai',215],['Mumbai','Goa',345],['Kochi','Kozhikode',180],['Hyderabad','Bengaluru',360],['Kolkata','New Delhi',620]]
+for(const city of new Set([...routes.flatMap(r=>r.slice(0,2)),'Jaipur','Pune','Ahmedabad','Varanasi','Thiruvananthapuram'])) $('stations').append(new Option(city,city))
+for(const [a,b,fare] of routes.slice(0,3)){
+ const card=document.createElement('article')
+ card.innerHTML='<button><span class="icon">'+document.querySelector('.brand').innerHTML.split('</svg>')[0].replace('42','26').replace('42','26')+'</svg></span><span>'+a+' → '+b+'<small>From ₹'+fare+'</small></span><span style="margin-left:auto">↗</span></button>'
+ card.querySelector('button').onclick=()=>{from.value=a;to.value=b;$('plan').scrollIntoView({behavior:'smooth'});day.focus({preventScroll:true})}
+ $('cards').append(card)
+}
+document.querySelector('.swap').onclick=e=>{e.preventDefault();[from.value,to.value]=[to.value,from.value]}
+$('plan').onsubmit=e=>{
+ e.preventDefault()
+ let a=from.value.trim(),b=to.value.trim()
+ if(!a||!b||a.toLowerCase()===b.toLowerCase()){alert('Enter two different stations.');return}
+ const price=routes.find(r=>r.includes(a)&&r.includes(b))?.[2]||420
+ $('summary').textContent=a+' → '+b+' · '+$('coach').value+($('tatkal').checked?' · Tatkal':'')
+ $('results').replaceChildren()
+ for(let i=0;i<($('flex').checked?4:2);i++){
+ if(i===1&&$('available').checked)continue
+ const date=new Date(day.value+'T12:00:00')
+ date.setDate(date.getDate()+Math.max(0,i-1))
+ const fare=Math.round(price*[1,1,2.5,3.6,5][$('coach').selectedIndex])+i*45+($('tatkal').checked?150:0)
+ const item=document.createElement('article')
+ item.innerHTML='<b>'+date.toLocaleDateString('en-IN',{day:'numeric',month:'short'})+' · '+(i%2?'18:40':'07:15')+' departure</b><small>'+(i===1?'Waitlist':'Available')+' · ₹'+fare+'</small>'
+ $('results').append(item)
+ }
+ document.querySelector('dialog').showModal()
+}
+</script></html>
